@@ -1,0 +1,11 @@
+[CAMERA_PARAMS]
+camera_name = camera1
+resolution = [640 480]
+cx = 333.10665
+cy = 253.01716
+fx = 395.32228
+fy = 395.86680
+distortion_model = plumb_bob
+dist = [-9.413361e-02 -8.374589e-04 3.176887e-04 -3.987077e-04 3.289896e-03 0.000000e+00 0.000000e+00 0.000000e+00 ]
+
+Average err. of reprojection: 0.144174 pixels (OpenCV error=0.144174)
